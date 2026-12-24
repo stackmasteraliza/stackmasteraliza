@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-alizaali.com-A78BFA?style=for-the-badge&labelColor=0d1117)](https://alizaali.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-004182?style=for-the-badge)](https://www.linkedin.com/in/stackmasteraliza/)
-[![Email](https://img.shields.io/badge/Email-B71C1C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:stackmasteraliza@gmail.com)
+[![Email](https://img.shields.io/badge/Email-B71C1C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alizaalidev@gmail.com)
 [![YouTube](https://img.shields.io/badge/YouTube-8B0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@stackmasteraliza/)
 [![Instagram](https://img.shields.io/badge/Instagram-8B2252?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/stackmasteraliza/)
 
@@ -63,7 +63,7 @@ More client work and case notes are on [alizaali.com](https://alizaali.com).
 
 ## 📬 Let's Work Together
 
-Have a web app, mobile app or API to build? Email me at [stackmasteraliza@gmail.com](mailto:stackmasteraliza@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/stackmasteraliza/).
+Have a web app, mobile app or API to build? Email me at [alizaalidev@gmail.com](mailto:alizaalidev@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/stackmasteraliza/).
 
 <div align="center">
 
